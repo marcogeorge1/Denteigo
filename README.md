@@ -116,6 +116,27 @@ To become a trusted oral-care brand that helps people build healthier dental rou
 
 ---
 
+## 📊 Key Performance Indicators (KPIs)
+
+* Reach and impressions.
+* Follower growth.
+* Engagement rate.
+* Video views.
+* Customer inquiries and leads.
+* Orders and conversion rate.
+
+---
+
+## 🗓️ Work Plan
+
+1. Research & Planning: Market and audience research.
+2. Brand Development: Identity, logo, and social media pages.
+3. Content Creation: Posts, Reels, and marketing scripts.
+4. Marketing Execution: Publishing, engagement, and campaigns.
+5. Performance Analysis: Tracking KPIs and improving results.
+
+---
+
 ## 💬 Our Message
 
 **Your Smile, Simplified.**
