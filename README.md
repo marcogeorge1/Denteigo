@@ -19,13 +19,6 @@ Denteigo brings essential oral-care products together in practical kits designed
 
 ---
 
-## Drive Link
-
-
-👉 https://drive.google.com/drive/folders/1nBfpqrJ_hLvxnCBOLT_OqG7ujOnRc3iL?usp=sharing
-
----
-
 ## 🔗 Follow Us
 
 Stay connected and discover more about Denteigo:
