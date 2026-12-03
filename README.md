@@ -31,7 +31,7 @@ Denteigo brings essential oral-care products together in practical kits designed
 Stay connected and discover more about Denteigo:
 
 - 📘 Facebook: https://www.facebook.com/share/1awJzcNu3C/?mibextid=wwXIfr
-- 📸 Instagram: https://www.instagram.com/orbix870/
+- 📸 Instagram: https://www.instagram.com/denteigokits/
 - 🎵 TikTok: https://www.tiktok.com/@denteigo?_r=1&_t=ZS-9BoNDBtff3l
 
 ---
